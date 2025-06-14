@@ -467,13 +467,8 @@ int main(int argc, char** argv) {
 
 	print_log(MAIN_LOG, "Starting New Game", false);
 	loc = Location::load_location("Valley");
-	print_location(loc);
-
-	//std::vector<std::string> e = { "wolf","orc" };
-	//loc = new Location("Valley", 12, 30, e, 0.4);
 	Location* l2 = Location::load_location("Plain");
-	loc->establish_connection(l2, DIRECTION::WEST);
-	print_location(loc);
+	loc->establish_connection(l2, DIRECTION::WEST);;
 
 	std::cout << "\nHello! Welcome to this world! \n\n Choose who you want to be: \n"
 		<< "1 = Cleric    2 = Warrior\n"
